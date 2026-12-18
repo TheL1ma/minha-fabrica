@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · minha-fabrica</title>
+<meta name="description" content="What data minha-fabrica accesses, what it stores, for how long and how to delete it.">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="alternate" hreflang="pt-BR" href="../privacidade.html">
+</head>
+<body>
+
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="index.html"><span>minha-fabrica</span></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="index.html">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a class="lingua" href="../privacidade.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+    </nav>
+  </div>
+</header>
+
+<main class="documento">
+  <div class="largura texto">
+    <h1>Privacy Policy</h1>
+    <p class="data">Effective December 17, 2026.</p>
+
+    <p>minha-fabrica is a personal command-line tool. It runs only on the computer of the creator of the O Plano B channel and is used to upload videos, set thumbnails and schedule publishing on the owner's own channels. This policy explains what data the tool accesses, what it stores, for how long and how to delete it.</p>
+
+    <div class="aviso"><p>Before first use, the tool shows the address of this policy and of the Terms and only continues after you type "aceito" (Portuguese for "I agree"). By agreeing, you accept this Privacy Policy and to the <a href="terms.html">Terms of Use</a>, which include the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p></div>
+
+    <h2 id="section-1">1. YouTube API Services</h2>
+    <p>minha-fabrica uses YouTube API Services (YouTube Data API v3). Data handled by YouTube and Google is also subject to the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> (http://www.google.com/policies/privacy).</p>
+
+    <h2 id="section-2">2. What data the tool accesses</h2>
+    <p>Only with your authorization, given through Google sign-in (OAuth 2.0), with two scopes: <code>youtube.upload</code> (upload videos) and <code>youtube.force-ssl</code> (see and edit your videos). With them, the tool:</p>
+    <ul>
+      <li>reads the ID, name and handle (@) of the channel you connected;</li>
+      <li>uploads the video with the title, description, tags, language, privacy status, publish time and the made-for-kids and synthetic-content settings you chose;</li>
+      <li>sets the thumbnail you chose;</li>
+      <li>reads the status and title of one of your videos before changing its publish time, and changes that time.</li>
+    </ul>
+    <p>The <code>youtube.force-ssl</code> scope would allow more, such as deleting videos or comments. minha-fabrica does none of that. It does not read comments, subscribers, statistics or other channels' data, and it does not delete anything on YouTube.</p>
+
+    <h2 id="section-3">3. What is stored and where</h2>
+    <p>Everything stays on the computer where the tool runs, in files inside the tool's folder. minha-fabrica has no server and no database.</p>
+    <ul>
+      <li><strong>Authorization for each channel:</strong> the Google access tokens, the granted scopes, the channel's ID, name and handle, and the connection date.</li>
+      <li><strong>Upload log:</strong> date, channel, action (upload, scheduling or thumbnail change), video link and title, and the publish time.</li>
+      <li><strong>List of uploaded files:</strong> a fingerprint of the file, the file name and the video ID and title, so the same file is not uploaded twice.</li>
+      <li><strong>Upload in progress:</strong> the upload session address, to resume an interrupted upload. It is deleted when the upload finishes or after 7 days.</li>
+      <li><strong>Record of agreement:</strong> the date you agreed to this policy and the Terms, and the version you agreed to.</li>
+    </ul>
+    <p>The tool does not use cookies. The minha-fabrica website does not use cookies or analytics either. The service that hosts the website may keep technical access logs, such as IP address and time.</p>
+
+    <h2 id="section-4">4. How data is used and shared</h2>
+    <ul>
+      <li>Data is used only to do what you asked: upload, set thumbnails for and schedule your videos.</li>
+      <li>It only travels between your computer and Google, over an encrypted connection (HTTPS).</li>
+      <li>It is not sold, rented or shared with anyone, internally or externally. Nobody other than the computer's owner has access to it.</li>
+      <li>The tool shows no ads and does not let third parties serve content.</li>
+    </ul>
+
+    <h2 id="section-5">5. How long data is kept</h2>
+    <ul>
+      <li>The authorization is kept while the channel stays connected.</li>
+      <li>Data that comes from the YouTube API (the channel's ID, name and handle, and the video IDs and titles) is refreshed or deleted within 30 days, as required by the YouTube Developer Policies. Once it is 20 days old, the tool reads it again the next time it talks to Google anyway. Anything older than 30 days that was not read again is deleted automatically at the start of any command.</li>
+      <li>The upload log keeps each line for 30 days. A video deleted on YouTube is removed from the list of uploaded files when the tool checks that list.</li>
+    </ul>
+
+    <h2 id="section-6">6. How to revoke access and delete your data</h2>
+    <ul>
+      <li><strong>Revoke access:</strong> at any time, on your Google Account security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. After that, the tool can no longer access the channel.</li>
+      <li><strong>Disconnect a channel:</strong> the <code>desconectar &lt;alias&gt;</code> command revokes the authorization at Google and deletes from the computer the channel's file and everything about it in the upload log, the list of uploaded files and any stalled uploads.</li>
+      <li><strong>Delete what is stored on the computer:</strong> you can also delete by hand the channel's file in <code>youtube\canais\</code> and the <code>youtube\envios\</code> folder. If you ask by email, the data is deleted within 7 days.</li>
+      <li><strong>Data on YouTube:</strong> deleting minha-fabrica's data does not change anything on YouTube. To delete videos or other data on YouTube, use YouTube or YouTube Studio.</li>
+    </ul>
+
+    <h2 id="section-7">7. Security</h2>
+    <p>Tokens stay only on the computer where the tool runs. The tool never shows keys or tokens on screen, and the Google sign-in uses PKCE, which protects it against interception.</p>
+
+    <h2 id="section-8">8. Changes to this policy</h2>
+    <p>If this policy changes, the new version is published on this page with the new date at the top.</p>
+
+    <h2 id="section-9">9. Contact</h2>
+    <p>Questions or complaints about privacy: <a href="mailto:vitorlcvf@gmail.com">vitorlcvf@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="largura">
+    <nav aria-label="Footer links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+      <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>
+    </nav>
+    <p>This tool uses YouTube API Services. It is not affiliated with YouTube or Google.</p>
+    <p>Contact: <a href="mailto:vitorlcvf@gmail.com">vitorlcvf@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

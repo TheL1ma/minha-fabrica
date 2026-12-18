@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · minha-fabrica</title>
+<meta name="description" content="Quais dados o minha-fabrica acessa, o que guarda, por quanto tempo e como apagar.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="index.html"><span>minha-fabrica</span></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="index.html">Início</a>
+      <a href="privacidade.html" aria-current="page">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+      <a class="lingua" href="en/privacy.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="documento">
+  <div class="largura texto">
+    <h1>Política de Privacidade</h1>
+    <p class="data">Vale a partir de 17/12/2026.</p>
+
+    <p>O minha-fabrica é um programa pessoal de linha de comando. Ele roda só no computador do criador do canal O Plano B e serve para enviar vídeos, aplicar capas e agendar publicações nos canais do próprio dono. Esta política explica quais dados o programa acessa, o que ele guarda, por quanto tempo e como apagar.</p>
+
+    <div class="aviso"><p>Antes do primeiro uso, o programa mostra o endereço desta política e dos Termos e só continua depois que você digita "aceito". Ao aceitar, você concorda com esta Política de Privacidade e com os <a href="termos.html">Termos de Uso</a>, que incluem os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.</p></div>
+
+    <h2 id="secao-1">1. Serviços de API do YouTube</h2>
+    <p>O minha-fabrica usa os Serviços de API do YouTube (YouTube Data API v3). O que passa pelo YouTube e pelo Google também segue a <a href="http://www.google.com/policies/privacy">Política de Privacidade do Google</a> (http://www.google.com/policies/privacy).</p>
+
+    <h2 id="secao-2">2. Quais dados o programa acessa</h2>
+    <p>Só com a sua autorização, dada no login do Google (OAuth 2.0), com duas permissões: <code>youtube.upload</code> (enviar vídeos) e <code>youtube.force-ssl</code> (ver e editar os seus vídeos). Com elas, o programa:</p>
+    <ul>
+      <li>lê o ID, o nome e o endereço (@) do canal que você conectou;</li>
+      <li>envia o vídeo com o título, a descrição, as tags, o idioma, a privacidade, a data de publicação e as marcações de conteúdo para crianças e de conteúdo sintético que você escolheu;</li>
+      <li>aplica a capa que você escolheu;</li>
+      <li>lê o status e o título de um vídeo seu antes de mudar a data de publicação, e muda essa data.</li>
+    </ul>
+    <p>A permissão <code>youtube.force-ssl</code> permitiria mais coisas, como apagar vídeos ou comentários. O minha-fabrica não faz nada disso. Ele não lê comentários, inscritos, estatísticas nem dados de outros canais, e não apaga nada no YouTube.</p>
+
+    <h2 id="secao-3">3. O que fica guardado e onde</h2>
+    <p>Tudo fica no computador onde o programa roda, em arquivos dentro da pasta do programa. O minha-fabrica não tem servidor nem banco de dados.</p>
+    <ul>
+      <li><strong>Autorização de cada canal:</strong> os tokens de acesso do Google, as permissões concedidas, o ID, o nome e o endereço do canal e a data da conexão.</li>
+      <li><strong>Histórico de envios:</strong> data, canal, o que foi feito (envio, agendamento ou troca de capa), link e título do vídeo e a data de publicação.</li>
+      <li><strong>Lista de arquivos já enviados:</strong> uma impressão digital do arquivo, o nome do arquivo e o ID e o título do vídeo, para não subir o mesmo arquivo duas vezes.</li>
+      <li><strong>Envio em andamento:</strong> o endereço da sessão de envio, para continuar um envio que caiu. É apagado quando o envio termina ou depois de 7 dias.</li>
+      <li><strong>Registro do aceite:</strong> a data em que você aceitou esta política e os Termos, e a versão aceita.</li>
+    </ul>
+    <p>O programa não usa cookies. O site do minha-fabrica também não usa cookies nem ferramentas de análise. O serviço que hospeda o site pode guardar registros técnicos de acesso, como endereço IP e horário.</p>
+
+    <h2 id="secao-4">4. Como os dados são usados e compartilhados</h2>
+    <ul>
+      <li>Os dados servem só para fazer o que você pediu: enviar, pôr capa e agendar os seus vídeos.</li>
+      <li>Eles só trafegam entre o seu computador e o Google, por conexão criptografada (HTTPS).</li>
+      <li>Eles não são vendidos, alugados nem compartilhados com ninguém, nem dentro nem fora. Ninguém além do dono do computador tem acesso a eles.</li>
+      <li>O programa não mostra anúncios e não deixa terceiros exibirem conteúdo.</li>
+    </ul>
+
+    <h2 id="secao-5">5. Por quanto tempo</h2>
+    <ul>
+      <li>A autorização fica guardada enquanto o canal estiver conectado.</li>
+      <li>Os dados que vêm da API do YouTube (o ID, o nome e o endereço do canal e o ID e o título dos vídeos) são atualizados ou apagados em até 30 dias, como pedem as políticas do YouTube para desenvolvedores. Quando passam de 20 dias, o programa lê de novo esses dados no próximo uso em que já fala com o Google. O que passa de 30 dias sem ser lido de novo é apagado sozinho no começo de qualquer comando.</li>
+      <li>O histórico de envios guarda cada linha por 30 dias. Um vídeo apagado no YouTube sai da lista de arquivos já enviados quando o programa confere a lista.</li>
+    </ul>
+
+    <h2 id="secao-6">6. Como revogar o acesso e apagar seus dados</h2>
+    <ul>
+      <li><strong>Revogar o acesso:</strong> a qualquer momento, na página de segurança da sua Conta do Google: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. Depois disso, o programa não consegue mais acessar o canal.</li>
+      <li><strong>Desconectar um canal:</strong> o comando <code>desconectar &lt;apelido&gt;</code> cancela a autorização no Google e apaga do computador o arquivo do canal e tudo o que é dele no histórico, na lista de arquivos enviados e nos envios parados.</li>
+      <li><strong>Apagar o que está no computador:</strong> você também pode apagar à mão o arquivo do canal em <code>youtube\canais\</code> e a pasta <code>youtube\envios\</code>. Se você pedir por e-mail, os dados são apagados em até 7 dias.</li>
+      <li><strong>Dados no YouTube:</strong> apagar os dados do minha-fabrica não muda nada no YouTube. Para apagar vídeos ou outros dados no YouTube, use o YouTube ou o YouTube Studio.</li>
+    </ul>
+
+    <h2 id="secao-7">7. Segurança</h2>
+    <p>Os tokens ficam só no computador onde o programa roda. O programa nunca mostra chaves nem tokens na tela, e a conexão com o Google usa PKCE, que protege o login contra interceptação.</p>
+
+    <h2 id="secao-8">8. Mudanças nesta política</h2>
+    <p>Se esta política mudar, a versão nova é publicada nesta página com a data nova no topo.</p>
+
+    <h2 id="secao-9">9. Contato</h2>
+    <p>Dúvidas ou reclamações sobre privacidade: <a href="mailto:vitorlcvf@gmail.com">vitorlcvf@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="largura">
+    <nav aria-label="Links do rodapé">
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+      <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>
+      <a href="http://www.google.com/policies/privacy">Política de Privacidade do Google</a>
+    </nav>
+    <p>Este programa usa os Serviços de API do YouTube. Não é afiliado ao YouTube nem ao Google.</p>
+    <p>Contato: <a href="mailto:vitorlcvf@gmail.com">vitorlcvf@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

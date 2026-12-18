@@ -1,0 +1,98 @@
+/* minha-fabrica: preto, branco e amarelo, sem fontes nem scripts de fora */
+:root {
+  --preto: #111111;
+  --texto: #222222;
+  --cinza: #5a5a5a;
+  --linha: #e2e2e2;
+  --fundo: #ffffff;
+  --fundo-2: #f6f6f4;
+  --amarelo: #ffd400;
+  --titulo: "Montserrat", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --corpo: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --mono: "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--corpo);
+  font-size: 18px;
+  line-height: 1.6;
+}
+a { color: var(--preto); text-decoration-color: var(--amarelo); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+a:hover { background: var(--amarelo); }
+a:focus-visible { outline: 3px solid var(--preto); outline-offset: 2px; }
+code { font-family: var(--mono); font-size: 0.88em; background: var(--fundo-2); border: 1px solid var(--linha); border-radius: 4px; padding: 0 5px; white-space: nowrap; }
+
+.largura { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.texto > * { max-width: 760px; }
+
+/* topo */
+.topo { border-bottom: 1px solid var(--linha); }
+.topo .largura { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; flex-wrap: wrap; }
+.marca { font-family: var(--titulo); font-weight: 900; font-size: 22px; color: var(--preto); text-decoration: none; letter-spacing: -0.3px; }
+.marca span { box-shadow: inset 0 -8px 0 var(--amarelo); }
+.marca:hover { background: none; }
+.menu { display: flex; gap: 20px; flex-wrap: wrap; font-size: 16px; font-weight: 600; }
+.menu a { text-decoration: none; padding: 2px 0; }
+.menu a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--amarelo); }
+.menu .lingua { color: var(--cinza); font-weight: 500; }
+
+/* abertura */
+.abertura { padding: 72px 0 56px; }
+.chamada { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--cinza); margin: 0 0 12px; }
+h1 { font-family: var(--titulo); font-weight: 900; font-size: clamp(40px, 7vw, 68px); line-height: 1.05; letter-spacing: -1.5px; color: var(--preto); margin: 0 0 20px; }
+.lead { font-size: clamp(20px, 2.4vw, 24px); line-height: 1.45; max-width: 740px; margin: 0 0 28px; }
+.fatos { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.fatos li { border: 2px solid var(--preto); border-radius: 999px; padding: 6px 16px; font-size: 16px; font-weight: 600; }
+
+/* seções */
+.secao { padding: 56px 0; border-top: 1px solid var(--linha); }
+.secao.cinza { background: var(--fundo-2); }
+h2 { font-family: var(--titulo); font-weight: 900; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.15; letter-spacing: -0.5px; color: var(--preto); margin: 0 0 24px; }
+h3 { font-family: var(--titulo); font-weight: 800; font-size: 21px; line-height: 1.25; color: var(--preto); margin: 0 0 8px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.cartao { background: var(--fundo); border: 2px solid var(--preto); border-top: 8px solid var(--amarelo); border-radius: 12px; padding: 22px; }
+.cartao p { margin: 0; }
+.passos { counter-reset: passo; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.passos li { counter-increment: passo; display: grid; grid-template-columns: 48px 1fr; gap: 16px; align-items: start; }
+.passos li::before { content: counter(passo); width: 44px; height: 44px; border-radius: 50%; background: var(--preto); color: var(--amarelo); font-family: var(--titulo); font-weight: 900; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+.passos strong { color: var(--preto); }
+.botao { display: inline-block; margin-top: 8px; padding: 12px 22px; background: var(--preto); color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.botao:hover { background: var(--amarelo); color: var(--preto); }
+
+/* selo do YouTube: nunca o maior elemento da página, sempre com link para o YouTube */
+.youtube { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.youtube .selo { display: inline-block; line-height: 0; padding: 6px; border-radius: 6px; }
+.youtube .selo:hover { background: none; outline: 2px solid var(--linha); }
+.youtube .selo img { height: 100px; width: auto; display: block; }
+.selo-falta { display: inline-block; line-height: 1.3; font-size: 15px; color: var(--cinza); border: 2px dashed var(--cinza); border-radius: 6px; padding: 14px 18px; }
+.youtube p { margin: 0; flex: 1 1 360px; }
+
+/* páginas de texto (privacidade e termos) */
+.documento { padding: 56px 0 64px; }
+.documento h1 { font-size: clamp(36px, 5.5vw, 52px); margin-bottom: 8px; }
+.documento .data { color: var(--cinza); font-size: 16px; margin: 0 0 32px; }
+.documento h2 { font-size: 24px; margin: 40px 0 12px; }
+.documento ul { padding-left: 22px; }
+.documento li { margin: 6px 0; }
+.aviso { border-left: 6px solid var(--amarelo); background: var(--fundo-2); padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 24px 0; }
+.aviso p { margin: 0; }
+.falta { background: var(--amarelo); color: var(--preto); font-weight: 700; padding: 0 4px; }
+
+/* rodapé */
+.rodape { border-top: 4px solid var(--preto); padding: 32px 0 40px; font-size: 16px; color: var(--cinza); }
+.rodape nav { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 14px; font-weight: 600; }
+.rodape p { margin: 4px 0; }
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .abertura { padding: 48px 0 40px; }
+  .secao { padding: 44px 0; }
+  .youtube .selo img { height: 76px; }
+  .menu { gap: 6px 14px; font-size: 15px; }
+  .topo .largura { padding-top: 12px; padding-bottom: 12px; }
+}
